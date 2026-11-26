@@ -2,7 +2,7 @@
 
 # Justin L. Gojar — Portfolio
 
-**QA Tester · IT Student · Web Developer**
+**Frontend Developer · React Developer · IT Student**
 
 Personal portfolio built with React and Vite, deployed on Cloudflare.
 
@@ -14,18 +14,11 @@ Personal portfolio built with React and Vite, deployed on Cloudflare.
 
 ## About Me
 
-I'm an aspiring **QA tester** and **BS Information Technology** student at **Sorsogon State University – Bulan Campus** in Bulan, Sorsogon, Philippines. I care about quality: catching bugs early, writing clear test cases, and making sure every feature works for everyone who uses it.
+I'm a **frontend developer** and **BS Information Technology** student at **Sorsogon State University – Bulan Campus** in Bulan, Sorsogon, Philippines. I build web interfaces with React, JavaScript, and CSS, focusing on clear layouts, responsive design, and thoughtful interactions.
 
-On my capstone project, **Bulan Senior Care**, I handled testing across the whole system:
+My projects include **Bulan Senior Care**, a React-based system for managing senior citizen records and benefits, and **Equalize Gender**, an awareness platform with interactive charts and a quiz. Through these projects, I continue to grow my skills in component-based development, styling, and connecting interfaces to data.
 
-| Area | Tool |
-| --- | --- |
-| API testing | Postman |
-| End-to-end testing | Playwright |
-
-I also build with React, so I understand the code behind what I test.
-
-> *"Quality is not an accident. I test every detail so it works for everyone who uses it."*
+> *"I build interfaces with care, one component and one interaction at a time."*
 
 ---
 
@@ -49,11 +42,11 @@ A gender awareness and inclusion platform on gender-based violence and harassmen
 
 | Category | Technologies |
 | --- | --- |
-| **Frontend Frameworks** | HTML · CSS · JavaScript · TypeScript · Tailwind CSS · React · Vite |
+| **Frontend Development** | HTML · CSS · JavaScript · TypeScript · Tailwind CSS · React · Vite |
 | **Backend Frameworks & Data** | Python · MySQL · PHP · Laravel · Node.js · Express |
-| **Testing** | Postman · Playwright |
+| **API & Browser Tools** | Postman · Playwright |
 | **Hosting & Deployment** | Vercel · Railway · Netlify · Cloudflare · Supabase |
-| **Tools** | Git · GitHub · Figma · Claude Code · Codex · Docker · XAMPP · VS Code · Cursor |
+| **Design & Development Tools** | Git · GitHub · Figma · Claude Code · Codex · Docker · XAMPP · VS Code · Cursor |
 
 ---
 

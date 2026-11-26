@@ -220,13 +220,13 @@ export default function Contact() {
       <div className="container">
         <Reveal className="center">
           <h2 className="sec-title">Contact <span className="red-text">Me</span></h2>
-          <p className="sec-sub">Have something in mind? Send a message and let's connect.</p>
+          <p className="sec-sub">Have a website in mind? Let's build something together.</p>
         </Reveal>
 
         <div className="grid">
           <Reveal className="panel-card">
             <h3>Get in Touch</h3>
-            <p className="sub">Feel free to reach out if you want to collaborate, discuss ideas, or simply say hello.</p>
+            <p className="sub">Reach out about frontend opportunities, a web project, or a collaboration.</p>
             <ContactForm toast={toast} />
             <div className="divider" />
             <div className="connect-title">Connect With Me</div>

@@ -12,34 +12,21 @@ export const profile = {
   cv: 'https://drive.google.com/file/d/1VnmM_Mc_d1JEL7APnQ5w-uaAXZ6k22Lb/view?usp=drive_link',
   email: 'gojarjustinofficial@gmail.com',
   location: 'Bulan, Sorsogon, Philippines',
-  headline: ['Welcome to', 'My Portfolio'],
-  cardRole: 'QA Tester', // small text on the ID card
+  headline: ['Frontend', 'Developer'],
+  cardRole: 'Frontend Developer', // small text on the ID card
   roles: [
-    'QA Tester',
-    'Manual Tester',
-    'Bug Hunter',
-    'Test Case Writer',
-    'API Tester',
-    'Performance Tester',
-    'Security Tester',
-    'Detail-Oriented',
-    'Quality Advocate',
+    'Frontend Developer',
+    'React Developer',
+    'Web Interface Builder',
     'Problem Solver',
-    'Creative Vibe Coder',
-    'Web Developer',
-    'App Developer',
-    'Tech Explorer',
-    'Digital Creator',
-    'Interface Innovator',
-    'Design Thinker',
   ],
   heroText:
-    "Hi! I'm Justin, a QA tester who makes sure software works the way people expect it to. I test web apps end to end, from UI details and user flows to APIs, performance and security, and I document every bug clearly so it gets fixed fast.",
+    "Hi! I'm Justin, a frontend developer who builds web interfaces with React, JavaScript, and CSS. I turn ideas into responsive pages, reusable components, and thoughtful interactions that make websites easy to use.",
   about: [
-    'An aspiring QA tester and IT student at Sorsogon State University - Bulan Campus in Bulan, Sorsogon, on a journey of learning, testing and growing. I care about quality: catching bugs early, writing clear test cases and making sure every feature works for everyone who uses it.',
-    'On my capstone project, Bulan Senior Care, I handled testing across the system: API checks with Postman and end-to-end browser testing with Playwright. I also build with React, so I understand the code behind what I test.',
+    'I am a frontend developer and IT student at Sorsogon State University - Bulan Campus in Bulan, Sorsogon. I enjoy bringing ideas to life in the browser, with a focus on clear layouts, responsive design, and the small details that make an interface feel natural.',
+    'My projects include Bulan Senior Care, a React-based system for managing senior citizen records and benefits, and Equalize Gender, an awareness platform with interactive charts and a quiz. Through these projects, I continue to grow my skills in component-based development, styling, and connecting interfaces to data.',
   ],
-  quote: 'Quality is not an accident. I test every detail so it works for everyone who uses it.',
+  quote: 'I build interfaces with care, one component and one interaction at a time.',
 }
 
 export const projects = [
@@ -63,7 +50,7 @@ export const projects = [
       { src: '/projects/bulan-senior-care/my-profile.webp', alt: 'Bulan SeniorCare my profile', caption: 'My profile' },
     ],
     short:
-      'A senior-citizen management system with records, benefits tracking and a dashboard for local government staff.',
+      'A React web app with a staff dashboard, senior citizen records, and benefits tracking for local government.',
     description:
       'Bulan Senior Care is a senior-citizen management system built for the Office of Senior Citizen Affairs (OSCA) of the Local Government Unit of Bulan, Sorsogon. It digitizes senior citizen records and benefits tracking, and gives local government staff a dashboard to manage everything in one place.',
     tech: ['React', 'Node.js', 'MySQL', 'Vercel', 'Railway'],
@@ -92,7 +79,7 @@ export const projects = [
       { src: '/projects/equalize-gender/sources.webp', alt: 'Sources page', caption: 'Sources' },
     ],
     short:
-      'A gender awareness and inclusion platform on gender-based violence and harassment, built around official Philippine data and laws.',
+      'A React and TypeScript awareness platform featuring interactive charts, a myth-or-fact quiz, and educational resources.',
     description:
       'A gender awareness and inclusion platform on gender-based violence and harassment, built around official Philippine data and laws (RA 9262, RA 9710, RA 11313, RA 11596), with interactive statistics, a myth-or-fact quiz, and take-action resources.',
     tech: ['React', 'TypeScript', 'TanStack Start', 'Tailwind CSS', 'Chart.js', 'Vercel'],
@@ -116,7 +103,7 @@ export const certificates = [
 // Grouped by category; icon keys map to logos in components/TechIcon.jsx
 export const techStack = [
   {
-    category: 'Frontend Frameworks',
+    category: 'Frontend Development',
     items: [
       { name: 'HTML', icon: 'html', url: 'https://developer.mozilla.org/en-US/docs/Web/HTML' },
       { name: 'CSS', icon: 'css', url: 'https://developer.mozilla.org/en-US/docs/Web/CSS' },
@@ -139,7 +126,7 @@ export const techStack = [
     ],
   },
   {
-    category: 'Testing',
+    category: 'API & Browser Tools',
     items: [
       { name: 'Postman', icon: 'postman', url: 'https://www.postman.com' },
       { name: 'Playwright', icon: 'playwright', url: 'https://playwright.dev' },
@@ -156,7 +143,7 @@ export const techStack = [
     ],
   },
   {
-    category: 'Tools',
+    category: 'Design & Development Tools',
     items: [
       { name: 'Git', icon: 'git', url: 'https://git-scm.com' },
       { name: 'GitHub', icon: 'github', url: 'https://github.com' },
@@ -176,7 +163,7 @@ export const experience = [
     period: '2024 — 2026',
     title: 'Capstone Project',
     place: 'Sorsogon State University - Bulan Campus',
-    description: 'Led a team building a full-stack government system; owned architecture, frontend, backend and deployment.',
+    description: 'Led a team building Bulan Senior Care, developing its React frontend for records, benefits tracking, and staff dashboards alongside backend integration and deployment.',
   },
   {
     period: '2023 — Present',

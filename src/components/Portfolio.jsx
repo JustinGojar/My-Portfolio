@@ -34,7 +34,7 @@ export default function Portfolio() {
       <div className="container">
         <Reveal className="center">
           <h2 className="sec-title">Portfolio <span className="red-text">Showcase</span></h2>
-          <p className="sec-sub">Explore my journey through projects, certifications, and technical expertise.</p>
+          <p className="sec-sub">Explore my web projects, frontend skills, and learning milestones.</p>
         </Reveal>
 
         <Reveal delay={120}>
