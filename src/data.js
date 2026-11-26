@@ -108,8 +108,9 @@ export const projects = [
 ]
 
 export const certificates = [
-  { title: 'Certificate of Completion', issuer: 'Your Issuing Organization', image: '/certificates/certificate-1.svg' },
-  { title: 'Certificate of Participation', issuer: 'Your Seminar / Workshop', image: '/certificates/certificate-2.svg' },
+  { title: 'Introduction to HTML', issuer: 'Sololearn · Issued Jan 23, 2025', image: '/certificates/sololearn-html.webp' },
+  { title: 'Introduction to CSS', issuer: 'Sololearn · Issued Jan 29, 2025', image: '/certificates/sololearn-css.webp' },
+  { title: 'Introduction to JavaScript', issuer: 'Sololearn · Issued Feb 1, 2025', image: '/certificates/sololearn-javascript.webp' },
 ]
 
 // Grouped by category; icon keys map to logos in components/TechIcon.jsx
@@ -187,7 +188,7 @@ export const experience = [
 
 export const socials = [
   { name: 'GitHub', handle: '@justingojar', url: 'https://github.com/justingojar', icon: 'github' },
-  { name: 'LinkedIn', handle: 'Justin Gojar', url: 'https://www.linkedin.com/in/justin-gojar-4b88583b3', icon: 'linkedin' },
+  { name: 'LinkedIn', handle: 'Justin Gojar', url: 'https://www.linkedin.com/in/justingojar', icon: 'linkedin' },
   { name: 'Facebook', handle: '@gojar.justin', url: 'https://www.facebook.com/gojar.justin', icon: 'facebook' },
   { name: 'Telegram', handle: '@parzival609', url: 'https://t.me/parzival609', icon: 'telegram' },
   { name: 'Email', handle: 'gojarjustinofficial@gmail.com', url: 'mailto:gojarjustinofficial@gmail.com', icon: 'email', wide: true },
