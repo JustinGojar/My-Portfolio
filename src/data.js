@@ -9,7 +9,7 @@ export const profile = {
   name: 'Justin L. Gojar',
   firstName: 'Justin',
   photo: '/avatar.webp',
-  cv: 'https://drive.google.com/file/d/1mRELQQ7i9zHVEPE7eDc5N3Xen0ZmaVJ1/view?usp=sharing',
+  cv: 'https://drive.google.com/file/d/1VnmM_Mc_d1JEL7APnQ5w-uaAXZ6k22Lb/view?usp=drive_link',
   email: 'gojarjustinofficial@gmail.com',
   location: 'Bulan, Sorsogon, Philippines',
   headline: ['Welcome to', 'My Portfolio'],
